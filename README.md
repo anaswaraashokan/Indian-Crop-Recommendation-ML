@@ -60,3 +60,14 @@ The model was trained using:
 
 ```python
 KNeighborsClassifier(n_neighbors=5)
+
+## 📈 Results
+
+The KNN model achieved a test accuracy of **98.33%**.
+
+The model was evaluated using:
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
