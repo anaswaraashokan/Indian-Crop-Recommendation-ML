@@ -1,73 +1,121 @@
-# 🌱 Indian Crop Recommendation Using Machine Learning
+# 🌱 Indian Crop Recommendation System
 
 ## 📌 Project Overview
 
-This project uses Machine Learning to recommend suitable crops based on agricultural and environmental parameters.
+The Indian Crop Recommendation System is a Machine Learning project that recommends suitable crops based on soil nutrients, weather conditions, and geographical location.
 
-The project implements the K-Nearest Neighbors (KNN) classification algorithm to predict the most suitable crop.
+The project uses the **K-Nearest Neighbors (KNN)** algorithm to predict suitable crops and provides an interactive web interface developed using Streamlit.
 
-## 🎯 Objective
+## 🎯 Project Objectives
 
-The objective of this project is to build a machine learning model that can recommend crops based on:
+- Recommend suitable crops based on agricultural parameters.
+- Analyze soil nutrients and environmental conditions.
+- Provide an interactive interface for crop prediction.
+- Store prediction history using MySQL.
 
-- Soil Nitrogen
-- Soil Phosphorus
-- Soil Potassium
-- Temperature
-- Humidity
-- Soil pH
-- Rainfall
-- State
+## 🛠️ Technologies Used
 
-## 📊 Dataset
+- **Programming Language:** Python
+- **Machine Learning:** K-Nearest Neighbors (KNN)
+- **Libraries:** Pandas, NumPy, Scikit-learn
+- **Web Framework:** Streamlit
+- **Database:** MySQL
+- **Development Environment:** PyCharm, Jupyter Notebook
 
-The dataset contains agricultural and environmental information used for crop recommendation.
+## 📊 Dataset Features
 
-### Features
+The model uses the following input features:
 
 | Feature | Description |
 |---|---|
-| N_SOIL | Nitrogen content in soil |
-| P_SOIL | Phosphorus content in soil |
-| K_SOIL | Potassium content in soil |
+| N_SOIL | Nitrogen content |
+| P_SOIL | Phosphorus content |
+| K_SOIL | Potassium content |
 | TEMPERATURE | Temperature |
 | HUMIDITY | Humidity |
-| ph | Soil pH |
+| ph | Soil pH value |
 | RAINFALL | Rainfall |
-| STATE | State |
-| CROP | Target crop |
+| STATE | Indian state |
 
-## 🔄 Machine Learning Workflow
+**Target Variable:** CROP
 
-1. Data Loading
-2. Data Understanding
-3. Data Cleaning
-4. Exploratory Data Analysis
-5. Categorical Encoding
-6. Train-Test Split
-7. Feature Scaling
-8. KNN Model Training
-9. Model Evaluation
-10. Confusion Matrix
+## 🤖 Machine Learning Workflow
 
-## 🤖 Machine Learning Model
+1. Data collection
+2. Data preprocessing
+3. Exploratory Data Analysis (EDA)
+4. Categorical feature encoding
+5. Feature scaling using StandardScaler
+6. Model training using KNN
+7. Model evaluation
+8. Saving the trained model and preprocessing objects
 
-### K-Nearest Neighbors (KNN)
+## ✨ Application Features
 
-KNN is a supervised machine learning classification algorithm that predicts the class of a new data point based on the classes of its nearest neighbors.
+- Interactive Streamlit interface.
+- Input fields for soil and environmental parameters.
+- State selection.
+- Real-time crop recommendations.
+- MySQL integration for storing prediction history.
+- Agriculture-themed user interface.
 
-The model was trained using:
+## 📁 Project Structure
 
-```python
-KNeighborsClassifier(n_neighbors=5)
+```text
+Indian-Crop-Recommendation/
+│
+├── Indian_Crop_Recommendation.ipynb
+├── app.py
+├── crop.py
+├── bg.jpg
+├── indiancrop_dataset.csv
+├── knn2_crop.sav
+├── scaler2_crop.sav
+├── feature_columns2.sav
+├── label_encoder_crop2.sav
+├── requirements.txt
+└── README.md
+```
 
-## 📈 Results
+## ⚙️ Installation and Setup
 
-The KNN model achieved a test accuracy of **98.33%**.
+**Step 1: Clone the repository**
 
-The model was evaluated using:
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- Confusion Matrix
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+**Step 2: Navigate to the project folder**
+
+```bash
+cd Indian-Crop-Recommendation
+```
+
+**Step 3: Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**Step 4: Run the Streamlit application**
+
+```bash
+streamlit run app.py
+```
+
+## 🌿 Application Output
+
+The application accepts agricultural parameters and displays a suitable crop recommendation based on the trained KNN model.
+
+## 🚀 Future Enhancements
+
+- Deploy the application online.
+- Improve model performance.
+- Add more agricultural datasets.
+- Provide detailed crop information and farming recommendations.
+
+## 👩‍💻 Author
+
+**Anaswara Ashokan**
+
+Machine Learning | Python | Data Science
